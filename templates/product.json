@@ -1360,7 +1360,7 @@
           "type": "question",
           "settings": {
             "question": "What makes an Oushak rug special?",
-            "answer": "<p>Oushak rugs are among the most celebrated traditional rugs in the world, known for their soft color palettes, large-scale motifs, and refined elegance. Originating from centuries-old weaving traditions, they are valued for their ability to bring warmth, sophistication, and timeless character to a space. At Bisha Rugs, each Oushak is handwoven by skilled artisans, ensuring every piece carries its own individuality and craftsmanship.<br/></p>",
+            "answer": "<p>Oushak rugs are among the most celebrated traditional rugs in the world, known for their&nbsp;<strong>soft color palettes, large-scale motifs, and refined elegance</strong>. Originating from centuries-old weaving traditions, they are valued for their ability to bring warmth, sophistication, and timeless character to a space.</p><p>At Bisha Rugs, each Oushak is&nbsp;<strong>handwoven by skilled artisans</strong>, ensuring every piece carries its own individuality and craftsmanship.</p>",
             "custom_class": ""
           }
         },
@@ -1368,7 +1368,7 @@
           "type": "question",
           "settings": {
             "question": "Why invest in a handmade Oushak rug?",
-            "answer": "<p>Yes, we ship all over the world. Shipping costs will apply, and will be added at checkout. We run discounts and promotions all year, so stay tuned for exclusive deals.</p>",
+            "answer": "<p>Unlike mass-produced rugs, a handwoven Oushak is crafted slowly and intentionally. The result is a piece that brings warmth, artistry, and lasting value to your home.</p><p>It is not simply a decorative object — it is a piece of living craftsmanship designed to be enjoyed for generations.</p>",
             "custom_class": ""
           }
         },
@@ -1376,7 +1376,7 @@
           "type": "question",
           "settings": {
             "question": "How should I care for my Oushak rug?",
-            "answer": "<p>It depends on where you are. Orders processed here will take 5-7 business days to arrive. Overseas deliveries can take anywhere from 7-16 days. Delivery details will be provided in your confirmation email.</p>",
+            "answer": "<p>To maintain the beauty of your rug:</p><p></p><ul><li>Vacuum gently without a rotating brush<br/></li><li>Rotate the rug periodically for even wear<br/></li><li>Blot spills immediately with a clean cloth<br/></li><li>Professional rug cleaning is recommended for deep cleaning<br/></li></ul><p>With proper care, a handwoven Oushak can last for decades.</p>",
             "custom_class": ""
           }
         },
@@ -1384,7 +1384,7 @@
           "type": "question",
           "settings": {
             "question": "Can I return my rug?",
-            "answer": "<p>You can contact us through our contact page! We will be happy to assist you.</p>",
+            "answer": "<p>Returns are accepted for&nbsp;<strong>standard (non-custom) rugs</strong>&nbsp;within&nbsp;<strong>7 days of delivery</strong>, provided the rug is unused and returned in original condition.</p><p>Custom or made-to-order rugs are not eligible for return.<br/></p><p>Please contact us before sending any item back so we can guide you through the return process.<br/>Note: Our business model are made to order and custom rugs.</p>",
             "custom_class": ""
           }
         },
@@ -1392,7 +1392,7 @@
           "type": "question",
           "settings": {
             "question": "What if my rug arrives damaged?",
-            "answer": "<p>You can contact us through our contact page! We will be happy to assist you.</p>",
+            "answer": "<p>In the rare event that a rug arrives damaged during transit, please contact us within&nbsp;<strong>48 hours of delivery</strong>&nbsp;and provide photographs of the rug and packaging.</p><p>We will work quickly to resolve the issue with a replacement or appropriate solution.</p>",
             "custom_class": ""
           }
         },
@@ -1400,7 +1400,7 @@
           "type": "question",
           "settings": {
             "question": "Do you ship internationally?",
-            "answer": "<p>You can contact us through our contact page! We will be happy to assist you.</p>",
+            "answer": "<p>Yes, we ship worldwide.</p><p>International orders may be subject to&nbsp;<strong>customs duties, taxes, or import fees</strong>&nbsp;determined by your country’s regulations. These charges are the responsibility of the customer unless otherwise stated.</p>",
             "custom_class": ""
           }
         }
